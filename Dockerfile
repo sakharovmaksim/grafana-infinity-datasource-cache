@@ -1,5 +1,5 @@
 # The build stage runs on the builder's platform and cross-compiles: no emulation for multi-arch images.
-FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine3.24 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine3.24 AS build
 ARG TARGETOS
 ARG TARGETARCH
 ARG VERSION=dev
